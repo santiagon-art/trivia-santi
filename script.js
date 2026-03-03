@@ -1,29 +1,21 @@
+let puntos = 0;
+let textoPuntos = document.querySelector("#textoPuntos");
+
 function verifRespuesta(pregunta, result) {
   let respuesta = document.querySelector(`input[name="${pregunta}"]:checked`);
   let resultado = document.querySelector(result);
   resultado.style.display = "block";
+  sigPregunta();
   
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  if (respuesta.value === "correcto") {
-    resultado.innerText = "Correcto"}
-  else {
-    resultado.innerText = "Incorrecto" }
+  if (respuesta.value === "correcto" ){
+     resultado.innerText = "Correcto"
+     puntos += 1;
+     textoPuntos.innerText = `Puntos: ${puntos}`;
+  }
+  else{
+    resultado.innerText = "Incorrecto"
+  }
 }
-sigPregunta();
-    //puntos += 1;
-    //textoPuntos.innerText = `Puntos: ${puntos}`;
 
 
 
@@ -87,35 +79,40 @@ sigPregunta();
 
 
 
-25
-   <input type = "radio" name = "p2" value = "incorrecto">
-26
-   <lable> Juego</input> <br>
-27
-   <input type = "radio" name = "p2" value = "incorrecto">
-28
-   <lable> Como</input> <br>
-29
-   <button onclick = "verifRespuesta('p2', '#result2')"> Chequear respuesta </button>
-30
-   <div class="result" id="result2"></div>
-31
-   
-32
-  </div>
-33
-   
-34
-   
-35
- </div>
-36
-</body>
-37
-</html>
-CSS
 
-CSS Options
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 //Variables para movimiento de preguntas
 var currentQ = 0;
 const questions = document.querySelectorAll(".contenedor");

@@ -3,7 +3,7 @@
 
   <head>
     <meta charset="UTF-8">
-    <title>Untitled</title>
+    <title>Trivia</title>
     <link rel="stylesheet" href="./style.css">
 
   </head>
@@ -17,33 +17,54 @@
   <title>Document</title>
 </head>
 <body>
- <div id="contenedor">
-   <h1> Pregunta 1 </h1>
-   <h2> como andas?</h2>
-   <input type = "radio" name = "p1" value = "correcto">
-   <lable> aca.. levandola..</input> <br>
-   <input type = "radio" name = "p1" value = "incorrecto">
-   <lable> estoy muerto de miedo</input> <br>
-   <input type = "radio" name = "p1" value = "incorrecto">
-   <lable> de luxe</input> <br>
-   <button onclick = "verifRespuesta('p1', '#result1')"> Chequear respuesta </button>
-   <div class="result" id="result1"></div>
-   
-   <h1> Pregunta 2 </h1>
-   <h2> Que haces?</h2>
-   <input type = "radio" name = "p2" value = "correcto">
-   <lable>Programo</input> <br>
-   <input type = "radio" name = "p2" value = "incorrecto">
-   <lable> Juego</input> <br>
-   <input type = "radio" name = "p2" value = "incorrecto">
-   <lable> Como</input> <br>
-   <button onclick = "verifRespuesta('p2', '#result2')"> Chequear respuesta </button>
-   <div class="result" id="result2"></div>
-   
+   <div id="textoPuntos" class="puntaje">
+    Puntos: 0
   </div>
+  
+ <div class = "contenedor">
+    <h1>Pregunta 1</h1>
+    <h2>¿En qué año se fundó el gloriso club atlético Peñarol?</h2>
    
+    <input type = "radio" name = "p1" value = "incorrecto">
+      <label> 1903 </label> <br>
+    <input type = "radio" name = "p1" value = "incorrecto">
+      <label> 1880 </label> <br>
+    <input type = "radio" name = "p1" value = "correcto">
+      <label> 1891 </label> <br>
    
- </div>
+    <button onclick = "verifRespuesta('p1', '#result1')"> Chequear respuesta </button>
+    <div class="result" id="result1"></div>
+   </div>
+  
+  <div class = "contenedor">
+    <h1>Pregunta 2</h1>
+    <h2>¿Cuantos quinqueños ganó Peñarol?</h2>
+    
+    <input type = "radio" name = "p2" value = "incorrecto">
+      <label> 1 </label> <br>
+    <input type = "radio" name = "p2" value = "correcto">
+      <label> 2 </label> <br>
+    <input type = "radio" name = "p2" value = "incorrecto">
+      <label> 3 </label> <br>
+    
+    <button onclick = "verifRespuesta('p2', '#result2')"> Chequear respuesta </button>
+    <div class="resultado" id="result2"></div>
+  </div>
+    
+  <div class = "contenedor">
+    <h1>Pregunta 3</h1>
+    <h2>Goleador historico de Peñarol</h2>
+    
+    <input type = "radio" name = "p3" value = "incorrecto">
+      <label> HiFernando Morena </label> <br>
+    <input type = "radio" name = "p3" value = "correcto">
+      <label> Diego Forlan </label> <br>
+    <input type = "radio" name = "p3" value = "incorrecto">
+      <label> Diego Aguirre </label> <br>
+    
+    <button onclick = "verifRespuesta('p3', '#result3')"> Chequear respuesta </button> 
+    <div class="resultado" id="result3"></div>
+  </div> 
 </body>
 </html>
     <script  src="./script.js"></script>
